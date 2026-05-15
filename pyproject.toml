@@ -1,0 +1,24 @@
+[project]
+name = "arucostuff"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Skye Sprung",email = "skye.sprung@edu.fh-joanneum.at"}
+]
+requires-python = "^3.14"
+dependencies = [
+    "jupyterlab (>=4.5.7,<5.0.0)",
+    "pandas (>=3.0.3,<4.0.0)",
+    "matplotlib (>=3.10.9,<4.0.0)",
+    "trimesh (>=4.6.4,<5.0.0)",
+    "manifold3d (>=3.0.1,<4.0.0)",
+    "xatlas (>=0.0.11,<0.0.12)",
+    "svg.py (>=1.10.0,<1.11)",
+    "cairosvg",
+    "opencv-python (>=4.13.0.92,<5.0.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
